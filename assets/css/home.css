@@ -1,0 +1,245 @@
+:root {
+  --cor-primaria: #2c3e50;
+  --cor-secundaria: #3498db;
+  --cor-sucesso: #27ae60;
+  --cor-perigo: #e74c3c;
+  --cor-alerta: #f39c12;
+  --cor-info: #17a2b8;
+  --cor-laranja: #e67e22;
+  --cor-roxo: #9b59b6;
+}
+
+.dashboard-header {
+  background: linear-gradient(135deg, var(--cor-primaria) 0%, #1a2530 100%);
+  color: white;
+  padding: 2rem 0;
+  margin-bottom: 2rem;
+  border-radius: 0 0 20px 20px;
+}
+
+.welcome-card {
+  background: white;
+  border-radius: 15px;
+  padding: 2rem;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+  border-left: 5px solid var(--cor-secundaria);
+}
+
+.stats-card {
+  border-radius: 15px;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  border: none;
+  height: 100%;
+}
+
+.stats-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.15) !important;
+}
+
+.stats-card .card-body {
+  padding: 1.5rem;
+}
+
+.stats-icon {
+  width: 60px;
+  height: 60px;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+  font-size: 1.5rem;
+}
+
+.stats-icon.primary {
+  background: rgba(52, 152, 219, 0.1);
+  color: var(--cor-secundaria);
+}
+
+.stats-icon.success {
+  background: rgba(39, 174, 96, 0.1);
+  color: var(--cor-sucesso);
+}
+
+.stats-icon.warning {
+  background: rgba(243, 156, 18, 0.1);
+  color: var(--cor-alerta);
+}
+
+.stats-icon.danger {
+  background: rgba(231, 76, 60, 0.1);
+  color: var(--cor-perigo);
+}
+
+.stats-icon.purple {
+  background: rgba(155, 89, 182, 0.1);
+  color: var(--cor-roxo);
+}
+
+.stats-icon.orange {
+  background: rgba(230, 126, 34, 0.1);
+  color: var(--cor-laranja);
+}
+
+.stats-value {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0.5rem 0;
+}
+
+.quick-actions {
+  background: white;
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+  margin-bottom: 2rem;
+}
+
+.action-btn {
+  padding: 1rem;
+  text-align: center;
+  border-radius: 10px;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+  background: #f8f9fa;
+}
+
+.action-btn:hover {
+  border-color: var(--cor-secundaria);
+  background: white;
+  transform: translateY(-3px);
+}
+
+.action-btn i {
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  color: var(--cor-secundaria);
+}
+
+.alert-banner {
+  border-radius: 10px;
+  border: none;
+  margin-bottom: 1.5rem;
+  animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+  0% {
+    box-shadow: 0 0 0 0 rgba(231, 76, 60, 0.4);
+  }
+
+  70% {
+    box-shadow: 0 0 0 10px rgba(231, 76, 60, 0);
+  }
+
+  100% {
+    box-shadow: 0 0 0 0 rgba(231, 76, 60, 0);
+  }
+}
+
+.product-row:hover {
+  background: linear-gradient(
+    90deg,
+    rgba(52, 152, 219, 0.05) 0%,
+    rgba(52, 152, 219, 0.02) 100%
+  );
+}
+
+.status-badge {
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.modal-excluir .modal-header {
+  background: linear-gradient(135deg, var(--cor-perigo) 0%, #c0392b 100%);
+  color: white;
+  border-radius: 15px 15px 0 0;
+}
+
+.modal-excluir .modal-content {
+  border-radius: 15px;
+  border: none;
+}
+
+.product-details {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin: 1rem 0;
+}
+
+.product-details h6 {
+  color: var(--cor-primaria);
+  margin-bottom: 0.5rem;
+}
+
+.data-table-wrapper {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+}
+
+.data-table-wrapper .card-header {
+  background: linear-gradient(135deg, var(--cor-primaria) 0%, #34495e 100%);
+  padding: 1.25rem 1.5rem;
+}
+
+.date-time-display {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 0.5rem 1rem;
+  border-radius: 10px;
+  font-size: 0.9rem;
+}
+
+.search-box {
+  position: relative;
+}
+
+.search-box i {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #6c757d;
+}
+
+.search-box input {
+  padding-left: 40px;
+  border-radius: 25px;
+  border: 2px solid #e9ecef;
+}
+
+.search-box input:focus {
+  border-color: var(--cor-secundaria);
+  box-shadow: 0 0 0 0.25rem rgba(52, 152, 219, 0.25);
+}
+
+.export-btn-group .btn {
+  border-radius: 25px;
+  padding: 0.5rem 1.25rem;
+  margin-left: 0.5rem;
+}
+
+@media (max-width: 768px) {
+  .stats-card {
+    margin-bottom: 1rem;
+  }
+
+  .action-btn {
+    margin-bottom: 1rem;
+  }
+
+  .dashboard-header {
+    padding: 1.5rem 0;
+  }
+
+  .welcome-card {
+    padding: 1.5rem;
+  }
+}
